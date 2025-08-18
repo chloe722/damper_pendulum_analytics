@@ -3,9 +3,15 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import os
+import sys
+
+if len(sys.argv) > 1:
+    DATA_FILE = sys.argv[1]
+else:
+    DATA_FILE = "data.csv"  # Default value
 
 # Load and clean data
-df = pd.read_csv("data.csv", encoding="latin1", sep=";")
+df = pd.read_csv(DATA_FILE, encoding="latin1", sep=";")
 df["x (cm)"] = df["x (cm)"].str.replace(",", ".").astype(float)
 df["Zeit (s)"] = df["Zeit (s)"].astype(str).str.replace(",", ".").astype(float)
 
