@@ -20,3 +20,5 @@ scipy==1.13.1
 six @ file:///AppleInternal/Library/BuildRoots/1db8ea6b-8e8d-11ee-9041-cedaeb4cabe2/Library/Caches/com.apple.xbs/Sources/python3/six-1.15.0-py2.py3-none-any.whl
 tzdata==2025.2
 zipp==3.23.0
+streamlit>=1.37
+xlsxwriter>=3.2
